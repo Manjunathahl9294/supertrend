@@ -1095,3 +1095,28 @@ Entry 2523.80 -> 2508.50 = -0.61% (-1.00 R)
 [2026-11-11 15:34:20] SETUP  ZENTEC | 125m Supertrend turned GREEN (daily green too).
 Buy above 1769.90 | SL 1750.50 (risk 1.10%) | LTP 1758.90
 Valid for the next 3 x 125-min candles.
+[2026-12-17 14:34:41] SETUP  APARINDS | 125m Supertrend turned GREEN (daily green too).
+Buy above 15406.00 | SL 15018.00 (risk 2.52%) | LTP 15513.00
+Valid for the next 3 x 125-min candles.
+[2026-12-17 14:34:43] >>> ENTRY APARINDS <<< | Broke 15406.00. LTP 15513.00
+STOP LOSS 15018.00  (risk 2.52%)
+Exit when the 125-min Supertrend turns red. 1R = 15794.00, 2R = 16182.00
+[2026-12-17 14:34:44] SETUP  KPITTECH | 125m Supertrend turned GREEN (daily green too).
+Buy above 564.45 | SL 556.00 (risk 1.50%) | LTP 553.60
+Valid for the next 3 x 125-min candles.
+[2026-12-17 14:34:45] SETUP  MOTILALOFS | 125m Supertrend turned GREEN (daily green too).
+Buy above 1323.70 | SL 1278.50 (risk 3.41%) | LTP 1298.00
+Valid for the next 3 x 125-min candles.
+[2026-12-17 14:34:46] SETUP  SUMICHEM | 125m Supertrend turned GREEN (daily green too).
+Buy above 360.95 | SL 343.40 (risk 4.86%) | LTP 362.75
+Valid for the next 3 x 125-min candles.
+[2026-12-17 14:34:47] >>> ENTRY SUMICHEM <<< | Broke 360.95. LTP 362.75
+STOP LOSS 343.40  (risk 4.86%)
+Exit when the 125-min Supertrend turns red. 1R = 378.50, 2R = 396.05
+[2026-12-17 14:34:48] SETUP  SYRMA | 125m Supertrend turned GREEN (daily green too).
+Buy above 1666.50 | SL 1621.50 (risk 2.70%) | LTP 1672.60
+Valid for the next 3 x 125-min candles.
+[2026-12-17 14:34:48] >>> ENTRY SYRMA <<< | Broke 1666.50. LTP 1672.60
+STOP LOSS 1621.50  (risk 2.70%)
+Exit when the 125-min Supertrend turns red. 1R = 1711.50, 2R = 1756.50
+[2026-12-17 14:34:49] CANCEL ZENTEC | 125m Supertrend flipped red before entry.
