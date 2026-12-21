@@ -1120,3 +1120,7 @@ Valid for the next 3 x 125-min candles.
 STOP LOSS 1621.50  (risk 2.70%)
 Exit when the 125-min Supertrend turns red. 1R = 1711.50, 2R = 1756.50
 [2026-12-17 14:34:49] CANCEL ZENTEC | 125m Supertrend flipped red before entry.
+[2026-12-21 15:26:19] >>> ENTRY KPITTECH <<< | Broke 564.45. LTP 560.95
+STOP LOSS 556.00  (risk 1.50%)
+Exit when the 125-min Supertrend turns red. 1R = 572.90, 2R = 581.35
+NOTE: price has pulled back to 560.95 - the trigger was hit earlier, between scans.
