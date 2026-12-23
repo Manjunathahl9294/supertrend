@@ -1128,3 +1128,38 @@ NOTE: price has pulled back to 560.95 - the trigger was hit earlier, between sca
 Entry 15406.00 -> 15018.00 = -2.52% (-1.00 R)
 [2026-12-22 15:13:28] EXIT   KPITTECH (STOPPED OUT) | Stop-loss hit - book out near 556.00
 Entry 564.45 -> 556.00 = -1.50% (-1.00 R)
+[2026-12-23 14:54:05] SETUP  ETERNAL | 125m Supertrend turned GREEN (daily green too).
+Buy above 407.90 | SL 404.15 (risk 0.92%) | LTP 409.45
+Valid for the next 3 x 125-min candles.
+[2026-12-23 14:54:06] >>> ENTRY ETERNAL <<< | Broke 407.90. LTP 409.45
+STOP LOSS 404.15  (risk 0.92%)
+Exit when the 125-min Supertrend turns red. 1R = 411.65, 2R = 415.40
+[2026-12-23 14:54:07] SETUP  FORTIS | 125m Supertrend turned GREEN (daily green too).
+Buy above 916.95 | SL 883.55 (risk 3.64%) | LTP 910.00
+Valid for the next 3 x 125-min candles.
+[2026-12-23 14:54:09] SETUP  KPRMILL | 125m Supertrend turned GREEN (daily green too).
+Buy above 1247.90 | SL 1235.00 (risk 1.03%) | LTP 1246.10
+Valid for the next 3 x 125-min candles.
+[2026-12-23 14:54:09] >>> ENTRY KPRMILL <<< | Broke 1247.90. LTP 1246.10
+STOP LOSS 1235.00  (risk 1.03%)
+Exit when the 125-min Supertrend turns red. 1R = 1260.80, 2R = 1273.70
+NOTE: price has pulled back to 1246.10 - the trigger was hit earlier, between scans.
+[2026-12-23 14:54:10] SETUP  KALYANKJIL | 125m Supertrend turned GREEN (daily green too).
+Buy above 718.40 | SL 710.00 (risk 1.17%) | LTP 714.20
+Valid for the next 3 x 125-min candles.
+[2026-12-23 14:54:11] SETUP  MANKIND | 125m Supertrend turned GREEN (daily green too).
+Buy above 2829.90 | SL 2799.00 (risk 1.09%) | LTP 2835.90
+Valid for the next 3 x 125-min candles.
+[2026-12-23 14:54:11] >>> ENTRY MANKIND <<< | Broke 2829.90. LTP 2835.90
+STOP LOSS 2799.00  (risk 1.09%)
+Exit when the 125-min Supertrend turns red. 1R = 2860.80, 2R = 2891.70
+[2026-12-23 14:54:12] EXPIRE MOTILALOFS | No breakout of 1323.70 within 3 candles.
+[2026-12-23 14:54:13] EXIT   SUMICHEM (TARGET) | 125m Supertrend turned RED - book out near 352.70
+Entry 360.95 -> 352.70 = -2.29% (-0.47 R)
+[2026-12-23 14:54:14] SETUP  URBANCO | 125m Supertrend turned GREEN (daily green too).
+Buy above 206.49 | SL 203.48 (risk 1.46%) | LTP 206.40
+Valid for the next 3 x 125-min candles.
+[2026-12-23 14:54:15] >>> ENTRY URBANCO <<< | Broke 206.49. LTP 206.40
+STOP LOSS 203.48  (risk 1.46%)
+Exit when the 125-min Supertrend turns red. 1R = 209.50, 2R = 212.51
+NOTE: price has pulled back to 206.40 - the trigger was hit earlier, between scans.
