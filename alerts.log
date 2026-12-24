@@ -1163,3 +1163,22 @@ Valid for the next 3 x 125-min candles.
 STOP LOSS 203.48  (risk 1.46%)
 Exit when the 125-min Supertrend turns red. 1R = 209.50, 2R = 212.51
 NOTE: price has pulled back to 206.40 - the trigger was hit earlier, between scans.
+[2026-12-24 15:10:34] SETUP  AUBANK | 125m Supertrend turned GREEN (daily green too).
+Buy above 959.40 | SL 953.20 (risk 0.65%) | LTP 953.00
+Valid for the next 3 x 125-min candles.
+[2026-12-24 15:10:35] SETUP  AETHER | 125m Supertrend turned GREEN (daily green too).
+Buy above 2110.30 | SL 2044.60 (risk 3.11%) | LTP 2087.20
+Valid for the next 3 x 125-min candles.
+[2026-12-24 15:10:37] EXIT   ETERNAL (STOPPED OUT) | Stop-loss hit - book out near 404.15
+Entry 407.90 -> 404.15 = -0.92% (-1.00 R)
+[2026-12-24 15:10:38] >>> ENTRY FORTIS <<< | Broke 916.95. LTP 907.35
+STOP LOSS 883.55  (risk 3.64%)
+Exit when the 125-min Supertrend turns red. 1R = 950.35, 2R = 983.75
+NOTE: price has pulled back to 907.35 - the trigger was hit earlier, between scans.
+[2026-12-24 15:10:40] EXIT   KPRMILL (STOPPED OUT) | Stop-loss hit - book out near 1235.00
+Entry 1247.90 -> 1235.00 = -1.03% (-1.00 R)
+[2026-12-24 15:10:40] >>> ENTRY KALYANKJIL <<< | Broke 718.40. LTP 718.75
+STOP LOSS 710.00  (risk 1.17%)
+Exit when the 125-min Supertrend turns red. 1R = 726.80, 2R = 735.20
+[2026-12-24 15:10:43] EXIT   URBANCO (STOPPED OUT) | Stop-loss hit - book out near 203.48
+Entry 206.49 -> 203.48 = -1.46% (-1.00 R)
