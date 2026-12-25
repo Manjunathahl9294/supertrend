@@ -1182,3 +1182,9 @@ STOP LOSS 710.00  (risk 1.17%)
 Exit when the 125-min Supertrend turns red. 1R = 726.80, 2R = 735.20
 [2026-12-24 15:10:43] EXIT   URBANCO (STOPPED OUT) | Stop-loss hit - book out near 203.48
 Entry 206.49 -> 203.48 = -1.46% (-1.00 R)
+[2026-12-25 15:12:50] SETUP  JAINREC | 125m Supertrend turned GREEN (daily green too).
+Buy above 292.80 | SL 278.95 (risk 4.73%) | LTP 292.00
+Valid for the next 3 x 125-min candles.
+[2026-12-25 15:12:54] SETUP  VIJAYA | 125m Supertrend turned GREEN (daily green too).
+Buy above 1619.00 | SL 1568.00 (risk 3.15%) | LTP 1608.10
+Valid for the next 3 x 125-min candles.
