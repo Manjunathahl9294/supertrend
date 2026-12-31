@@ -1188,3 +1188,18 @@ Valid for the next 3 x 125-min candles.
 [2026-12-25 15:12:54] SETUP  VIJAYA | 125m Supertrend turned GREEN (daily green too).
 Buy above 1619.00 | SL 1568.00 (risk 3.15%) | LTP 1608.10
 Valid for the next 3 x 125-min candles.
+[2026-12-31 15:29:49] >>> ENTRY AUBANK <<< | Broke 959.40. LTP 964.30
+STOP LOSS 953.20  (risk 0.65%)
+Exit when the 125-min Supertrend turns red. 1R = 965.60, 2R = 971.80
+[2026-12-31 15:29:51] CANCEL AETHER | 125m Supertrend flipped red before entry.
+[2026-12-31 15:29:53] EXIT   FORTIS (TARGET) | 125m Supertrend turned RED - book out near 902.85
+Entry 916.95 -> 902.85 = -1.54% (-0.42 R)
+[2026-12-31 15:29:54] >>> ENTRY JAINREC <<< | Broke 292.80. LTP 306.25
+STOP LOSS 278.95  (risk 4.73%)
+Exit when the 125-min Supertrend turns red. 1R = 306.65, 2R = 320.50
+[2026-12-31 15:29:55] EXIT   KALYANKJIL (STOPPED OUT) | Stop-loss hit - book out near 710.00
+Entry 718.40 -> 710.00 = -1.17% (-1.00 R)
+[2026-12-31 15:29:56] EXIT   MANKIND (STOPPED OUT) | Stop-loss hit - book out near 2799.00
+Entry 2829.90 -> 2799.00 = -1.09% (-1.00 R)
+[2026-12-31 15:29:57] EXIT   SYRMA (STOPPED OUT) | Stop-loss hit - book out near 1621.50
+Entry 1666.50 -> 1621.50 = -2.70% (-1.00 R)
